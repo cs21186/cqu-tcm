@@ -1,0 +1,210 @@
+// ============================================================================
+// 中医药国风主题 — 后台管理列表页样式
+// 前缀：tcm-admin-
+// ============================================================================
+
+.tcm-admin {
+  // 工具栏
+  &-toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  // 表格增强
+  &-table {
+    border-radius: var(--tcm-radius);
+    overflow: hidden;
+    border: 1px solid var(--tcm-border-light);
+
+    .el-table__header th {
+      font-family: var(--tcm-font-serif);
+      letter-spacing: 1px;
+    }
+  }
+
+  // 实体名称链接
+  &-entity-link {
+    cursor: pointer;
+    font-weight: 500;
+    &:hover { text-decoration: underline; text-underline-offset: 3px; }
+  }
+
+  // 表单对话框
+  &-form-dialog {
+    .el-form-item__label {
+      font-family: var(--tcm-font-serif);
+      color: var(--tcm-text);
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+  }
+}
+
+// ── 兼容旧类名 ──
+.toolbar { @extend .tcm-admin-toolbar; }
+
+// ============================================================================
+// 实体详情页
+// ============================================================================
+.tcm-entity {
+  &-header {
+    background: linear-gradient(135deg, #1A4A42 0%, #1A6B5C 50%, #1A5A4E 100%);
+    color: #D8EFE8;
+    padding: 32px;
+    border-radius: var(--tcm-radius-lg);
+    margin-bottom: 20px;
+    position: relative;
+
+    &-name {
+      font-size: 28px;
+      font-weight: 700;
+      font-family: var(--tcm-font-serif);
+      letter-spacing: 3px;
+    }
+
+    &-badge {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      margin-top: 8px;
+      background: rgba(255,255,255,0.12);
+    }
+  }
+
+  // 信息区块 — 分栏卡片
+  &-section {
+    background: #FFFDF7;
+    border-radius: var(--tcm-radius);
+    padding: 20px;
+    margin-bottom: 16px;
+    border: 1px solid var(--tcm-border-light);
+    box-shadow: var(--tcm-shadow);
+
+    &-title {
+      font-family: var(--tcm-font-serif);
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--tcm-primary-dark);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--tcm-primary-100);
+      letter-spacing: 2px;
+      position: relative;
+      &::after {
+        content: '';
+        position: absolute;
+        left: 0; bottom: -2px;
+        width: 30px; height: 2px;
+        background: var(--tcm-primary);
+        border-radius: 1px;
+      }
+    }
+  }
+
+  // 属性描述列表
+  &-descriptions {
+    .el-descriptions__label {
+      font-family: var(--tcm-font-serif);
+      color: var(--tcm-text-secondary);
+      font-size: 13px;
+    }
+    .el-descriptions__content {
+      font-size: 14px;
+    }
+  }
+}
+
+// ── 兼容旧类名 ──
+.entity-header {
+  @extend .tcm-entity-header;
+  .entity-name        { @extend .tcm-entity-header-name; }
+  .entity-type-badge  { @extend .tcm-entity-header-badge; }
+}
+
+// ============================================================================
+// 病例教学页
+// ============================================================================
+.tcm-case {
+  &-container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  // 诊单样式输入区
+  &-input-area {
+    background: linear-gradient(180deg, #FFFDF7 0%, #FFFEF9 100%);
+    border: 1px solid var(--tcm-border);
+    border-radius: var(--tcm-radius-lg);
+    padding: 20px;
+    position: relative;
+    // 表头装饰
+    &::before {
+      content: '诊　单';
+      position: absolute;
+      top: -14px; left: 20px;
+      background: var(--tcm-primary);
+      color: #fff;
+      padding: 2px 16px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-family: var(--tcm-font-serif);
+      letter-spacing: 4px;
+    }
+  }
+
+  // 分析步骤时间轴
+  &-steps {
+    .el-step__title {
+      font-family: var(--tcm-font-serif);
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+    .el-step__head.is-success .el-step__icon {
+      background: var(--tcm-bamboo);
+      border-color: var(--tcm-bamboo);
+    }
+    .el-step__head.is-process .el-step__icon {
+      background: var(--tcm-primary);
+      border-color: var(--tcm-primary);
+    }
+  }
+
+  // 分析日志
+  &-log {
+    max-height: 400px; overflow-y: auto; padding: 12px;
+    background: #FAF7F2; border-radius: var(--tcm-radius);
+    border: 1px solid var(--tcm-border-light);
+  }
+
+  // 用户输入
+  &-user-text {
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: var(--tcm-radius-sm);
+    background: var(--tcm-primary-light);
+    color: var(--tcm-text);
+    border: 1px solid rgba(26,107,92,0.1);
+  }
+
+  // AI 回复
+  &-ai-text {
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: var(--tcm-radius-sm);
+    background: #FFFDF7;
+    border: 1px solid var(--tcm-border-light);
+    line-height: 1.8;
+  }
+
+  // 追问选项
+  &-checklist {
+    .el-checkbox__label {
+      font-size: 13px;
+      color: var(--tcm-text);
+    }
+  }
+}

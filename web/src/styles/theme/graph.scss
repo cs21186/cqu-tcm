@@ -1,0 +1,63 @@
+// ============================================================================
+// 中医药国风主题 — 知识图谱页样式
+// 前缀：tcm-graph-
+// ============================================================================
+
+.tcm-graph {
+  &-container {
+    height: calc(100vh - var(--tcm-header-height) - 40px);
+    display: flex;
+    gap: 0;
+    border-radius: var(--tcm-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--tcm-shadow);
+    border: 1px solid var(--tcm-border-light);
+  }
+
+  &-canvas {
+    flex: 1;
+    background: #FFFDF7;
+  }
+
+  &-sidebar {
+    width: 320px;
+    background: linear-gradient(180deg, #FFFEF9 0%, #FFFDF5 100%);
+    border-left: 1px solid var(--tcm-border-light);
+    overflow-y: auto;
+    padding: 16px;
+  }
+
+  // 图例
+  &-legend-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 0 4px rgba(0,0,0,0.15);
+  }
+
+  &-legend-line {
+    width: 18px; height: 3px;
+    border-radius: 2px;
+    flex-shrink: 0;
+    opacity: 0.85;
+  }
+
+  // 搜索框适配
+  &-search {
+    .el-input__wrapper {
+      border-radius: var(--tcm-radius-sm);
+    }
+  }
+}
+
+// ── 兼容旧类名 ──
+.graph-container { @extend .tcm-graph-container; }
+.graph-canvas    { @extend .tcm-graph-canvas; }
+.graph-sidebar   { @extend .tcm-graph-sidebar; }
+
+// ============================================================================
+// ECharts 图谱节点配色（映射到 GraphExplorer.vue 中的 catColors）
+// 药材-竹青 / 方剂-赭石 / 症状-朱砂 / 证候-黛青
+// ============================================================================
+// 通过在 GraphExplorer 中替换 catColors 数组即可生效：
+// const catColors = ['#4A7C4F','#A0522D','#C0433B','#1A6B5C','#6B5B8A','#C0433B','#6B7B6A'];

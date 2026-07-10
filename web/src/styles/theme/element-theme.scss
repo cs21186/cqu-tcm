@@ -1,0 +1,105 @@
+// ============================================================================
+// 中医药国风主题 — Element Plus CSS 变量覆盖
+// 配色体系：黛青(主) / 赭石(warning) / 朱砂(danger) / 竹青(success)
+// ============================================================================
+
+:root {
+  // ── 品牌主色 — 黛青 ──
+  --tcm-primary:        #1A6B5C;
+  --tcm-primary-dark:   #125246;
+  --tcm-primary-light:  #E8F3F1;
+  --tcm-primary-50:     #F0F8F6;
+  --tcm-primary-100:    #D4EBE6;
+
+  // ── 辅助色 ──
+  --tcm-ochre:          #A0522D;   // 赭石 — warning
+  --tcm-ochre-light:    #FBF3ED;
+  --tcm-cinnabar:       #C0433B;   // 朱砂 — danger
+  --tcm-cinnabar-light: #FCF1F0;
+  --tcm-bamboo:         #4A7C4F;   // 竹青 — success
+  --tcm-bamboo-light:   #EDF4EE;
+
+  // ── 背景与表面 ──
+  --tcm-bg:             #F5F0E8;   // 宣纸米白
+  --tcm-card:           #FFFDF7;   // 卡片白
+  --tcm-surface:        #FAF7F2;
+
+  // ── 文字 ──
+  --tcm-text:           #2C2416;   // 深墨
+  --tcm-text-secondary: #7A7060;   // 灰墨
+
+  // ── 边框与阴影 ──
+  --tcm-border:         #E0D5C1;
+  --tcm-border-light:   #EDE5D5;
+  --tcm-shadow:         0 2px 12px rgba(26, 107, 92, 0.06);
+  --tcm-shadow-md:      0 4px 20px rgba(26, 107, 92, 0.1);
+
+  // ── 圆角 ──
+  --tcm-radius:         8px;
+  --tcm-radius-sm:      6px;
+  --tcm-radius-lg:      12px;
+
+  // ── 字体 ──
+  --tcm-font-serif:     'Noto Serif SC', 'STSong', 'SimSun', 'KaiTi', serif;
+  --tcm-font-sans:      'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+
+  // ── 布局 ──
+  --tcm-sidebar-width:  220px;
+  --tcm-header-height:  56px;
+
+  // ═══════════════════════════════════════════════════════
+  // Element Plus 原生 CSS 变量覆盖
+  // ═══════════════════════════════════════════════════════
+  --el-color-primary:           #1A6B5C;
+  --el-color-primary-light-3:   #3D8B7D;
+  --el-color-primary-light-5:   #68AB9E;
+  --el-color-primary-light-7:   #94CBBF;
+  --el-color-primary-light-8:   #B4DBD0;
+  --el-color-primary-light-9:   #D4EBE2;
+  --el-color-primary-dark-2:    #15554A;
+
+  --el-color-success:           #4A7C4F;
+  --el-color-success-light-3:   #6E9A72;
+  --el-color-success-light-5:   #92B895;
+  --el-color-success-light-7:   #B6D6B8;
+  --el-color-success-light-9:   #DAF0DB;
+
+  --el-color-warning:           #A0522D;
+  --el-color-warning-light-3:   #B57552;
+  --el-color-warning-light-5:   #CA987C;
+  --el-color-warning-light-7:   #DFBBA6;
+  --el-color-warning-light-9:   #F4DED0;
+
+  --el-color-danger:            #C0433B;
+  --el-color-danger-light-3:   #CC6962;
+  --el-color-danger-light-5:   #D88F89;
+  --el-color-danger-light-7:   #E4B5B0;
+  --el-color-danger-light-9:   #F0DBD7;
+
+  --el-color-info:              #7A7060;
+  --el-color-info-light-3:     #958D80;
+  --el-color-info-light-5:     #B0AAA0;
+  --el-color-info-light-7:     #CBC7BF;
+  --el-color-info-light-9:     #E6E4DF;
+
+  // ── 圆角 ──
+  --el-border-radius-base:      8px;
+  --el-border-radius-small:     6px;
+  --el-border-radius-round:     20px;
+
+  // ── 边框 ──
+  --el-border-color:           #E0D5C1;
+  --el-border-color-light:     #EDE5D5;
+
+  // ── 背景 ──
+  --el-bg-color:               #F5F0E8;
+  --el-bg-color-overlay:       #FFFDF7;
+
+  // ── 字体 ──
+  --el-font-family:            'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+
+  // ── 填充 ──
+  --el-fill-color-light:       #F5F0E8;
+  --el-fill-color-lighter:     #FAF7F2;
+  --el-fill-color-blank:       #FFFDF7;
+}
